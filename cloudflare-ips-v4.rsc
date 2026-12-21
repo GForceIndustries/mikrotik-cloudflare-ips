@@ -1,4 +1,4 @@
-# Generated on Sun Dec 20 10:59:40 2026 UTC
+# Generated on Mon Dec 21 13:23:58 2026 UTC
 /ip firewall address-list
 add list=cloudflare-ips-ipv4 address=173.245.48.0/20
 add list=cloudflare-ips-ipv4 address=103.21.244.0/22
